@@ -1,6 +1,6 @@
 {
 	"name": "@mailflare/plugin-email-ses",
-	"version": "1.0.2",
+	"version": "1.0.4",
 	"private": true,
 	"type": "module",
 	"exports": {
@@ -20,7 +20,7 @@
 			"app-email": "^1.0.0"
 		},
 		"sends": true,
-		"repository": "justhober/coworkinc-email-ses"
+		"repository": "mytaxsupportdev/coworkinc-email-ses"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*",
